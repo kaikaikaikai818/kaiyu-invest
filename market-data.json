@@ -1,15 +1,15 @@
 {
   "gold": {
-    "priceCNY": 787.65,
-    "updated": "2026-12-01T13:47:57.181503+00:00"
+    "priceCNY": 782.99,
+    "updated": "2026-12-04T08:45:06.098049+00:00"
   },
   "ndx": {
-    "value": 28.53,
-    "updated": "2026-12-01T13:47:57.181503+00:00"
+    "value": 29.14,
+    "updated": "2026-12-04T08:45:06.098049+00:00"
   },
   "spx": {
-    "value": 23.96,
-    "updated": "2026-12-01T13:47:57.181503+00:00"
+    "value": 24.17,
+    "updated": "2026-12-04T08:45:06.098049+00:00"
   },
   "catalog": [
     {
@@ -23,18 +23,18 @@
     {
       "name": "中概互联50",
       "code": "CSIH30533",
-      "value": 12.84,
-      "percentile": 0.24,
+      "value": 12.8,
+      "percentile": 0.2,
       "judge": "low",
       "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "中国互联",
       "code": "CSIH11136",
-      "value": 14.52,
+      "value": 14.4,
       "percentile": 0.32,
       "judge": "low",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "养老产业",
@@ -63,10 +63,10 @@
     {
       "name": "新经济",
       "code": "HKHSSCNE",
-      "value": 17.48,
-      "percentile": 0.92,
+      "value": 17.42,
+      "percentile": 0.77,
       "judge": "low",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "深证100",
@@ -143,18 +143,18 @@
     {
       "name": "香港大盘",
       "code": "HSFML25",
-      "value": 8.82,
-      "percentile": 39.08,
+      "value": 8.73,
+      "percentile": 36.64,
       "judge": "normal",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "国企指数",
       "code": "HKHSCEI",
-      "value": 9.1,
-      "percentile": 59.32,
+      "value": 9.0,
+      "percentile": 57.24,
       "judge": "normal",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "沪深300",
@@ -191,10 +191,10 @@
     {
       "name": "标普500",
       "code": "SP500",
-      "value": 22.83,
-      "percentile": 25.16,
+      "value": 22.84,
+      "percentile": 25.2,
       "judge": "low",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "深证成指",
@@ -215,10 +215,10 @@
     {
       "name": "纳指100",
       "code": "NDX",
-      "value": 25.75,
-      "percentile": 18.12,
+      "value": 25.78,
+      "percentile": 18.4,
       "judge": "low",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "TMT50",
@@ -367,10 +367,10 @@
     {
       "name": "恒生指数",
       "code": "HKHSI",
-      "value": 10.2,
-      "percentile": 41.64,
+      "value": 10.14,
+      "percentile": 40.08,
       "judge": "normal",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "基本面50",
@@ -450,7 +450,7 @@
       "value": 15.7,
       "percentile": 65.16,
       "judge": "normal",
-      "updated": "2026-12-01T16:00:00+00:00"
+      "updated": "2026-12-02T16:00:00+00:00"
     },
     {
       "name": "中证100",
@@ -509,5 +509,5 @@
       "updated": "2026-12-02T16:00:00+00:00"
     }
   ],
-  "generatedAt": "2026-12-03T15:11:51.803445+00:00"
+  "generatedAt": "2026-12-04T08:45:06.098049+00:00"
 }
