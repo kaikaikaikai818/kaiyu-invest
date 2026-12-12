@@ -1,64 +1,64 @@
 {
   "gold": {
-    "priceCNY": 801.81,
-    "updated": "2026-12-11T09:59:54.926767+00:00"
+    "priceCNY": 802.83,
+    "updated": "2026-12-12T03:09:07.512066+00:00"
   },
   "ndx": {
-    "value": 23.92,
-    "updated": "2026-12-11T09:59:54.926767+00:00"
+    "value": 24.22,
+    "updated": "2026-12-12T03:09:07.512066+00:00"
   },
   "spx": {
-    "value": 21.48,
-    "updated": "2026-12-11T09:59:54.926767+00:00"
+    "value": 21.53,
+    "updated": "2026-12-12T03:09:07.512066+00:00"
   },
   "catalog": [
     {
       "name": "证券公司",
       "code": "SZ399975",
-      "value": 11.88,
-      "percentile": 0.8,
+      "value": 11.8,
+      "percentile": 0.6,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中概互联50",
       "code": "CSIH30533",
-      "value": 13.03,
-      "percentile": 0.56,
+      "value": 13.1,
+      "percentile": 0.64,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中国互联",
       "code": "CSIH11136",
-      "value": 14.7,
-      "percentile": 0.72,
+      "value": 14.81,
+      "percentile": 0.84,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "养老产业",
       "code": "SZ399812",
-      "value": 15.3,
-      "percentile": 19.48,
+      "value": 15.33,
+      "percentile": 19.68,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "新能源车",
       "code": "SZ399417",
-      "value": 16.07,
-      "percentile": 3.56,
+      "value": 16.2,
+      "percentile": 4.2,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "恒生科技",
       "code": "HKHSTECH",
-      "value": 17.09,
-      "percentile": 2.71,
+      "value": 17.12,
+      "percentile": 2.84,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "新经济",
@@ -66,375 +66,375 @@
       "value": 17.37,
       "percentile": 0.77,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "深证100",
       "code": "SZ399330",
-      "value": 20.31,
-      "percentile": 19.48,
+      "value": 20.15,
+      "percentile": 18.92,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "全指可选",
       "code": "SH000989",
-      "value": 21.54,
-      "percentile": 27.4,
+      "value": 21.77,
+      "percentile": 29.56,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "国证食品",
-      "code": "SZ399396",
-      "value": 24.63,
-      "percentile": 29.76,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "创业板",
-      "code": "SZ399006",
-      "value": 26.45,
-      "percentile": 4.6,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "中证医疗",
-      "code": "SZ399989",
-      "value": 27.13,
-      "percentile": 11.2,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "全指医药",
-      "code": "SH000991",
-      "value": 28.46,
-      "percentile": 13.96,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "医药100",
-      "code": "SH000978",
-      "value": 28.74,
-      "percentile": 18.8,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "香港大盘",
-      "code": "HSFML25",
-      "value": 8.66,
-      "percentile": 34.68,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "国企指数",
-      "code": "HKHSCEI",
-      "value": 9.14,
-      "percentile": 60.6,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "沪深300",
-      "code": "SH000300",
-      "value": 13.46,
-      "percentile": 65.84,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "基本面60",
-      "code": "SZ399701",
-      "value": 18.67,
-      "percentile": 32.6,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "国证A指",
-      "code": "SZ399317",
-      "value": 19.11,
-      "percentile": 65.88,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "基本面120",
-      "code": "SZ399702",
-      "value": 19.99,
-      "percentile": 37.24,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "标普500",
-      "code": "SP500",
-      "value": 21.67,
-      "percentile": 17.76,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "5G通讯",
-      "code": "CSI931079",
-      "value": 23.54,
-      "percentile": 4.76,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "消费红利",
-      "code": "CSIH30094",
-      "value": 23.67,
-      "percentile": 32.32,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "纳指100",
-      "code": "NDX",
-      "value": 24.18,
-      "percentile": 7.36,
-      "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "深证成指",
       "code": "SZ399001",
-      "value": 24.26,
-      "percentile": 30.48,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "中证白酒",
-      "code": "SZ399997",
-      "value": 24.29,
-      "percentile": 32.68,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "TMT50",
-      "code": "SZ399610",
-      "value": 24.42,
-      "percentile": 3.48,
+      "value": 24.04,
+      "percentile": 28.64,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
-      "name": "中证环保",
-      "code": "SH000827",
-      "value": 24.77,
-      "percentile": 33.72,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "主要消费",
-      "code": "SH000932",
-      "value": 29.1,
-      "percentile": 50.88,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "科技龙头",
-      "code": "CSI931087",
-      "value": 29.44,
-      "percentile": 6.66,
+      "name": "创业板",
+      "code": "SZ399006",
+      "value": 26.17,
+      "percentile": 4.0,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
-      "name": "中证传媒",
-      "code": "SZ399971",
-      "value": 33.51,
-      "percentile": 42.84,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "中证电子",
-      "code": "CSI930652",
-      "value": 35.97,
-      "percentile": 21.72,
+      "name": "中证医疗",
+      "code": "SZ399989",
+      "value": 27.25,
+      "percentile": 11.44,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
-      "name": "中证1000",
-      "code": "SH000852",
-      "value": 36.95,
-      "percentile": 42.88,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "全指信息",
-      "code": "SH000993",
-      "value": 38.4,
-      "percentile": 13.76,
+      "name": "全指医药",
+      "code": "SH000991",
+      "value": 28.39,
+      "percentile": 13.64,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "医药100",
+      "code": "SH000978",
+      "value": 28.66,
+      "percentile": 18.52,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中证军工",
       "code": "SZ399967",
-      "value": 52.5,
-      "percentile": 13.52,
+      "value": 51.5,
+      "percentile": 10.72,
       "judge": "low",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "香港大盘",
+      "code": "HSFML25",
+      "value": 8.63,
+      "percentile": 33.12,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "国企指数",
+      "code": "HKHSCEI",
+      "value": 9.11,
+      "percentile": 59.56,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "沪深300",
+      "code": "SH000300",
+      "value": 13.37,
+      "percentile": 63.72,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "基本面60",
+      "code": "SZ399701",
+      "value": 18.63,
+      "percentile": 32.04,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "国证A指",
+      "code": "SZ399317",
+      "value": 19.0,
+      "percentile": 64.88,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "基本面120",
+      "code": "SZ399702",
+      "value": 19.9,
+      "percentile": 36.4,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "标普500",
+      "code": "SP500",
+      "value": 21.72,
+      "percentile": 18.12,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "5G通讯",
+      "code": "CSI931079",
+      "value": 23.12,
+      "percentile": 3.78,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "消费红利",
+      "code": "CSIH30094",
+      "value": 23.73,
+      "percentile": 32.44,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "TMT50",
+      "code": "SZ399610",
+      "value": 23.89,
+      "percentile": 1.92,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证白酒",
+      "code": "SZ399997",
+      "value": 24.35,
+      "percentile": 32.8,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "纳指100",
+      "code": "NDX",
+      "value": 24.44,
+      "percentile": 8.76,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "国证食品",
+      "code": "SZ399396",
+      "value": 24.73,
+      "percentile": 30.08,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证环保",
+      "code": "SH000827",
+      "value": 24.86,
+      "percentile": 34.2,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "科技龙头",
+      "code": "CSI931087",
+      "value": 28.72,
+      "percentile": 5.43,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "主要消费",
+      "code": "SH000932",
+      "value": 29.2,
+      "percentile": 51.28,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证传媒",
+      "code": "SZ399971",
+      "value": 33.62,
+      "percentile": 43.4,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证电子",
+      "code": "CSI930652",
+      "value": 34.87,
+      "percentile": 19.68,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证1000",
+      "code": "SH000852",
+      "value": 36.71,
+      "percentile": 41.52,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "全指信息",
+      "code": "SH000993",
+      "value": 37.28,
+      "percentile": 12.52,
+      "judge": "low",
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "标普价值",
       "code": "SPACEVCP",
       "value": 6.92,
-      "percentile": 62.6,
+      "percentile": 62.96,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中证银行",
       "code": "SZ399986",
-      "value": 7.81,
-      "percentile": 97.92,
+      "value": 7.8,
+      "percentile": 97.72,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "红利成长LV",
       "code": "CSI931157",
-      "value": 7.84,
-      "percentile": 55.51,
+      "value": 7.81,
+      "percentile": 54.4,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中证红利",
       "code": "SH000922",
-      "value": 9.13,
-      "percentile": 86.52,
+      "value": 9.09,
+      "percentile": 85.88,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "红利低波",
       "code": "CSIH30269",
-      "value": 9.14,
-      "percentile": 79.4,
+      "value": 9.11,
+      "percentile": 79.32,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "上证红利",
       "code": "SH000015",
-      "value": 9.24,
-      "percentile": 97.64,
+      "value": 9.21,
+      "percentile": 97.48,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "50AH优选",
       "code": "SH000170",
-      "value": 9.51,
-      "percentile": 44.84,
+      "value": 9.45,
+      "percentile": 43.48,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "300价值",
       "code": "SH000919",
-      "value": 9.77,
-      "percentile": 87.08,
+      "value": 9.74,
+      "percentile": 86.88,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "恒生指数",
+      "code": "HKHSI",
+      "value": 9.98,
+      "percentile": 36.08,
+      "judge": "normal",
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "300红利LV",
       "code": "CSI930740",
       "value": 10.03,
-      "percentile": 95.44,
+      "percentile": 95.32,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "恒生指数",
-      "code": "HKHSI",
-      "value": 10.04,
-      "percentile": 37.32,
-      "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "基本面50",
       "code": "SH000925",
-      "value": 10.15,
-      "percentile": 80.12,
+      "value": 10.14,
+      "percentile": 79.56,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "央视50",
       "code": "SZ399550",
-      "value": 11.06,
-      "percentile": 91.8,
+      "value": 11.07,
+      "percentile": 91.84,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "标普红利",
       "code": "CSPSADRP",
-      "value": 11.64,
-      "percentile": 99.4,
+      "value": 11.65,
+      "percentile": 99.44,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "上证50",
       "code": "SH000016",
-      "value": 11.88,
-      "percentile": 88.76,
+      "value": 11.79,
+      "percentile": 86.08,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "上证180",
       "code": "SH000010",
-      "value": 12.17,
-      "percentile": 81.12,
+      "value": 12.1,
+      "percentile": 78.52,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "MSCI中国",
       "code": "CSI716567",
-      "value": 13.43,
-      "percentile": 61.73,
+      "value": 13.34,
+      "percentile": 60.31,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "东证竞争",
       "code": "CSI931142",
-      "value": 13.95,
-      "percentile": 45.88,
+      "value": 13.86,
+      "percentile": 43.76,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "深证红利",
       "code": "SZ399324",
-      "value": 15.41,
-      "percentile": 37.4,
+      "value": 15.38,
+      "percentile": 36.2,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "标普质量",
@@ -442,72 +442,72 @@
       "value": 15.64,
       "percentile": 39.72,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "香港中小",
       "code": "SPHCMSHP",
-      "value": 15.8,
-      "percentile": 66.12,
+      "value": 15.76,
+      "percentile": 65.88,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中证100",
       "code": "SH000903",
-      "value": 15.96,
-      "percentile": 88.2,
+      "value": 15.89,
+      "percentile": 87.72,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "name": "中证煤炭",
-      "code": "SZ399998",
-      "value": 17.65,
-      "percentile": 83.16,
-      "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "德国DAX",
       "code": "GDAXI",
-      "value": 17.95,
-      "percentile": 52.8,
+      "value": 17.7,
+      "percentile": 50.24,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "name": "中证煤炭",
+      "code": "SZ399998",
+      "value": 17.91,
+      "percentile": 84.04,
+      "judge": "high",
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "500低波",
       "code": "CSI930782",
-      "value": 19.82,
-      "percentile": 48.48,
+      "value": 19.8,
+      "percentile": 48.16,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "中证500",
       "code": "SH000905",
-      "value": 27.96,
-      "percentile": 61.24,
+      "value": 27.67,
+      "percentile": 59.48,
       "judge": "normal",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "MSCI印度",
       "code": "935600",
-      "value": 38.6,
-      "percentile": 85.4,
+      "value": 38.17,
+      "percentile": 83.84,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     },
     {
       "name": "科创50",
       "code": "SH000688",
-      "value": 103.39,
-      "percentile": 77.49,
+      "value": 99.95,
+      "percentile": 76.32,
       "judge": "high",
-      "updated": "2026-12-09T16:00:00+00:00"
+      "updated": "2026-12-10T16:00:00+00:00"
     }
   ],
-  "generatedAt": "2026-12-11T09:59:54.926767+00:00"
+  "generatedAt": "2026-12-12T03:09:07.512066+00:00"
 }
