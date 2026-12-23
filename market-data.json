@@ -1,15 +1,15 @@
 {
   "gold": {
-    "priceCNY": 777.86,
-    "updated": "2026-12-22T23:38:15.042722+00:00"
+    "priceCNY": 775.07,
+    "updated": "2026-12-23T04:30:07.059541+00:00"
   },
   "ndx": {
     "value": 25.3,
-    "updated": "2026-12-22T23:38:15.042722+00:00"
+    "updated": "2026-12-23T04:30:07.059541+00:00"
   },
   "spx": {
     "value": 22.25,
-    "updated": "2026-12-22T23:38:15.042722+00:00"
+    "updated": "2026-12-23T04:30:07.059541+00:00"
   },
   "catalog": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "中概互联50",
       "code": "CSIH30533",
-      "value": 13.18,
+      "value": 13.21,
       "percentile": 0.8,
       "judge": "low",
       "updated": "2026-12-21T16:00:00+00:00"
@@ -31,10 +31,10 @@
     {
       "name": "中国互联",
       "code": "CSIH11136",
-      "value": 15.31,
-      "percentile": 1.68,
+      "value": 15.03,
+      "percentile": 1.36,
       "judge": "low",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "养老产业",
@@ -61,20 +61,20 @@
       "updated": "2026-12-21T16:00:00+00:00"
     },
     {
+      "name": "新经济",
+      "code": "HKHSSCNE",
+      "value": 17.3,
+      "percentile": 0.66,
+      "judge": "low",
+      "updated": "2026-12-21T16:00:00+00:00"
+    },
+    {
       "name": "深证100",
       "code": "SZ399330",
       "value": 17.34,
       "percentile": 6.24,
       "judge": "low",
       "updated": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "name": "新经济",
-      "code": "HKHSSCNE",
-      "value": 17.67,
-      "percentile": 2.14,
-      "judge": "low",
-      "updated": "2026-12-20T16:00:00+00:00"
     },
     {
       "name": "深证成指",
@@ -127,18 +127,18 @@
     {
       "name": "香港大盘",
       "code": "HSFML25",
-      "value": 8.74,
-      "percentile": 37.44,
+      "value": 8.78,
+      "percentile": 38.64,
       "judge": "normal",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "国企指数",
       "code": "HKHSCEI",
-      "value": 9.24,
-      "percentile": 62.56,
+      "value": 9.26,
+      "percentile": 62.84,
       "judge": "normal",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "沪深300",
@@ -181,20 +181,20 @@
       "updated": "2026-12-21T16:00:00+00:00"
     },
     {
+      "name": "标普500",
+      "code": "SP500",
+      "value": 22.22,
+      "percentile": 21.6,
+      "judge": "low",
+      "updated": "2026-12-21T16:00:00+00:00"
+    },
+    {
       "name": "全指可选",
       "code": "SH000989",
       "value": 22.27,
       "percentile": 35.12,
       "judge": "normal",
       "updated": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "name": "标普500",
-      "code": "SP500",
-      "value": 22.3,
-      "percentile": 22.08,
-      "judge": "low",
-      "updated": "2026-12-20T16:00:00+00:00"
     },
     {
       "name": "5G通讯",
@@ -375,10 +375,10 @@
     {
       "name": "恒生指数",
       "code": "HKHSI",
-      "value": 10.03,
-      "percentile": 37.12,
+      "value": 10.06,
+      "percentile": 38.2,
       "judge": "normal",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "基本面50",
@@ -455,10 +455,10 @@
     {
       "name": "香港中小",
       "code": "SPHCMSHP",
-      "value": 15.89,
-      "percentile": 66.96,
+      "value": 15.84,
+      "percentile": 66.36,
       "judge": "normal",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "德国DAX",
@@ -495,10 +495,10 @@
     {
       "name": "纳指100",
       "code": "NDX",
-      "value": 28.42,
-      "percentile": 37.08,
+      "value": 28.09,
+      "percentile": 35.16,
       "judge": "normal",
-      "updated": "2026-12-20T16:00:00+00:00"
+      "updated": "2026-12-21T16:00:00+00:00"
     },
     {
       "name": "MSCI印度",
@@ -509,5 +509,5 @@
       "updated": "2026-12-21T16:00:00+00:00"
     }
   ],
-  "generatedAt": "2026-12-22T23:38:15.042722+00:00"
+  "generatedAt": "2026-12-23T04:30:07.059541+00:00"
 }
