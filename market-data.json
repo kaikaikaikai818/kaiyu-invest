@@ -1,15 +1,15 @@
 {
   "gold": {
-    "priceCNY": 772.59,
-    "updated": "2026-12-28T21:18:26.164365+00:00"
+    "priceCNY": 776.6,
+    "updated": "2026-12-29T03:52:00.636656+00:00"
   },
   "ndx": {
     "value": 25.66,
-    "updated": "2026-12-28T21:18:26.164365+00:00"
+    "updated": "2026-12-29T03:52:00.636656+00:00"
   },
   "spx": {
     "value": 22.55,
-    "updated": "2026-12-28T21:18:26.164365+00:00"
+    "updated": "2026-12-29T03:52:00.636656+00:00"
   },
   "catalog": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "中概互联50",
       "code": "CSIH30533",
-      "value": 13.32,
+      "value": 13.29,
       "percentile": 0.84,
       "judge": "low",
       "updated": "2026-12-27T16:00:00+00:00"
@@ -31,10 +31,10 @@
     {
       "name": "中国互联",
       "code": "CSIH11136",
-      "value": 15.46,
-      "percentile": 1.88,
+      "value": 15.03,
+      "percentile": 1.4,
       "judge": "low",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "养老产业",
@@ -71,10 +71,10 @@
     {
       "name": "新经济",
       "code": "HKHSSCNE",
-      "value": 17.75,
-      "percentile": 2.7,
+      "value": 17.17,
+      "percentile": 0.41,
       "judge": "low",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "深证成指",
@@ -96,7 +96,7 @@
       "name": "国证食品",
       "code": "SZ399396",
       "value": 23.93,
-      "percentile": 27.88,
+      "percentile": 27.84,
       "judge": "low",
       "updated": "2026-12-27T16:00:00+00:00"
     },
@@ -143,10 +143,18 @@
     {
       "name": "香港大盘",
       "code": "HSFML25",
-      "value": 8.98,
-      "percentile": 44.44,
+      "value": 8.88,
+      "percentile": 41.52,
       "judge": "normal",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "name": "国企指数",
+      "code": "HKHSCEI",
+      "value": 9.35,
+      "percentile": 63.72,
+      "judge": "normal",
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "沪深300",
@@ -207,10 +215,10 @@
     {
       "name": "标普500",
       "code": "SP500",
-      "value": 22.55,
-      "percentile": 23.44,
+      "value": 22.5,
+      "percentile": 23.0,
       "judge": "low",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "TMT50",
@@ -341,14 +349,6 @@
       "updated": "2026-12-27T16:00:00+00:00"
     },
     {
-      "name": "国企指数",
-      "code": "HKHSCEI",
-      "value": 9.47,
-      "percentile": 66.04,
-      "judge": "normal",
-      "updated": "2026-12-24T16:00:00+00:00"
-    },
-    {
       "name": "50AH优选",
       "code": "SH000170",
       "value": 9.62,
@@ -373,20 +373,20 @@
       "updated": "2026-12-27T16:00:00+00:00"
     },
     {
+      "name": "恒生指数",
+      "code": "HKHSI",
+      "value": 10.16,
+      "percentile": 41.2,
+      "judge": "normal",
+      "updated": "2026-12-27T16:00:00+00:00"
+    },
+    {
       "name": "基本面50",
       "code": "SH000925",
       "value": 10.27,
       "percentile": 84.76,
       "judge": "high",
       "updated": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "name": "恒生指数",
-      "code": "HKHSI",
-      "value": 10.27,
-      "percentile": 44.84,
-      "judge": "normal",
-      "updated": "2026-12-24T16:00:00+00:00"
     },
     {
       "name": "央视50",
@@ -455,10 +455,10 @@
     {
       "name": "香港中小",
       "code": "SPHCMSHP",
-      "value": 16.04,
-      "percentile": 68.64,
+      "value": 15.64,
+      "percentile": 63.6,
       "judge": "normal",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "德国DAX",
@@ -495,10 +495,10 @@
     {
       "name": "纳指100",
       "code": "NDX",
-      "value": 28.65,
-      "percentile": 38.32,
+      "value": 28.53,
+      "percentile": 37.76,
       "judge": "normal",
-      "updated": "2026-12-24T16:00:00+00:00"
+      "updated": "2026-12-27T16:00:00+00:00"
     },
     {
       "name": "MSCI印度",
@@ -509,5 +509,5 @@
       "updated": "2026-12-27T16:00:00+00:00"
     }
   ],
-  "generatedAt": "2026-12-28T21:18:26.164365+00:00"
+  "generatedAt": "2026-12-29T03:52:00.636656+00:00"
 }
